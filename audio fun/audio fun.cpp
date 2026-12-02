@@ -13,7 +13,8 @@
 int main()
 {
     std::cout << "playing music\n\n";
-    PlaySound(TEXT("Date3.wav"), NULL, SND_FILENAME | SND_ASYNC | SND_LOOP);
+    const WCHAR* filepath = TEXT("Date3.wav");
+    PlaySound(filepath, NULL, SND_FILENAME | SND_ASYNC | SND_LOOP);
     std::string poop;
     std::cin >> poop;
 }
